@@ -1,0 +1,48 @@
+type User @table {
+  displayName: String!
+  email: String!
+  createdAt: Timestamp!
+  userType: String!
+  shippingAddress: String
+  billingAddress: String
+}
+
+type Product @table {
+  name: String!
+  price: Float!
+  description: String!
+  category: String!
+  stockQuantity: Int!
+  createdAt: Timestamp!
+  imageUrl: String
+  brand: String
+  seller: User
+}
+
+type Order @table {
+  orderDate: Timestamp!
+  totalAmount: Float!
+  status: String!
+  shippingAddress: String!
+  createdAt: Timestamp!
+  paymentMethod: String
+  customer: User
+}
+
+type OrderItem @table(key: ["order", "product"]) {
+  quantity: Int!
+  priceAtTimeOfOrder: Float!
+  order: Order!
+  product: Product!
+}
+
+type Cart @table {
+  createdAt: Timestamp!
+  customer: User
+}
+
+type CartItem @table(key: ["cart", "product"]) {
+  quantity: Int!
+  cart: Cart!
+  product: Product!
+}

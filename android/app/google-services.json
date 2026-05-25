@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "695857505196",
+    "project_id": "veloura-store-f233f",
+    "storage_bucket": "veloura-store-f233f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695857505196:android:f33b31244a98a0b1229009",
+        "android_client_info": {
+          "package_name": "com.example.fashion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCX8Df2dFHJ3UvXjrlg_Oorg1eHkIIWGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695857505196:android:ccd7cce5b218ae47229009",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCX8Df2dFHJ3UvXjrlg_Oorg1eHkIIWGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
